@@ -1,0 +1,1231 @@
+Node,NodeType,Arc,Depth,Cluster,LinkedTo
+Character_1,character,Skypiea,2,Allies,"Character_150,Character_16"
+Character_2,character,Impel Down,1,AncientLore,Character_15
+Character_3,character,Skypiea,2,Allies,"Character_214,Character_180,Character_479"
+Character_4,character,Dressrosa,1,Warlords,"Character_130,Character_57,Character_320"
+Character_5,character,Impel Down,2,Villains,Character_395
+Character_6,character,Alabasta,1,AncientLore,Character_164
+Character_7,character,Skypiea,2,CP0,"Character_449,Character_57,Character_262"
+Character_8,character,Wano,2,CP0,"Character_222,Character_150"
+Character_9,character,Dressrosa,1,Allies,"Character_249,Character_381"
+Character_10,character,Marineford,2,Myth,"Character_453,Character_396"
+Character_11,character,Whole Cake,1,CP0,"Character_302,Character_301,Character_355"
+Character_12,character,Marineford,1,Villains,Character_35
+Character_13,character,Enies Lobby,2,Islands,"Character_491,Character_440,Character_277"
+Character_14,character,Skypiea,1,Marines,"Character_27,Character_415"
+Character_15,character,Egghead,1,Supernovas,"Character_348,Character_408,Character_294"
+Character_16,character,Wano,1,CelestialDragons,"Character_234,Character_13,Character_23"
+Character_17,character,Alabasta,1,StrawHats,"Character_119,Character_117"
+Character_18,character,Marineford,2,StrawHats,Character_192
+Character_19,character,Impel Down,1,Warlords,Character_320
+Character_20,character,Egghead,1,Revolutionaries,"Character_46,Character_376,Character_475"
+Character_21,character,Alabasta,2,Revolutionaries,"Character_24,Character_213,Character_336"
+Character_22,character,Alabasta,2,Supernovas,"Character_93,Character_416"
+Character_23,character,Final Saga,2,CelestialDragons,"Character_433,Character_274"
+Character_24,character,Impel Down,1,Villains,"Character_98,Character_5"
+Character_25,character,Fishman Island,1,Allies,"Character_212,Character_336,Character_7"
+Character_26,character,Egghead,2,Islands,"Character_268,Character_276,Character_131"
+Character_27,character,Marineford,2,Myth,"Character_481,Character_427"
+Character_28,character,Fishman Island,1,StrawHatDestiny,"Character_236,Character_479,Character_172"
+Character_29,character,Fishman Island,1,Allies,"Character_384,Character_481"
+Character_30,character,Wano,2,AncientLore,"Character_48,Character_301"
+Character_31,character,Dressrosa,2,AncientLore,Character_142
+Character_32,character,Skypiea,2,CelestialDragons,"Character_154,Character_433"
+Character_33,character,Sabaody,1,StrawHatDestiny,"Character_88,Character_85,Character_397"
+Character_34,character,Enies Lobby,2,Supernovas,"Character_477,Character_376"
+Character_35,character,Egghead,1,Supernovas,Character_248
+Character_36,character,Thriller Bark,2,StrawHatDestiny,Character_254
+Character_37,character,Wano,1,AncientLore,"Character_36,Character_452"
+Character_38,character,Enies Lobby,2,CelestialDragons,"Character_263,Character_219"
+Character_39,character,Dressrosa,2,Islands,"Character_70,Character_395"
+Character_40,character,Water 7,1,TragedyBond,Character_309
+Character_41,character,Impel Down,1,Myth,"Character_335,Character_37,Character_386"
+Character_42,character,Impel Down,2,Islands,Character_20
+Character_43,character,Enies Lobby,2,CelestialDragons,"Character_413,Character_445"
+Character_44,character,Punk Hazard,2,StrawHats,"Character_121,Character_440,Character_322"
+Character_45,character,Sabaody,1,Supernovas,"Character_438,Character_482,Character_115"
+Character_46,character,Enies Lobby,2,TragedyBond,"Character_105,Character_174,Character_367"
+Character_47,character,Whole Cake,1,Marines,"Character_338,Character_184"
+Character_48,character,Skypiea,2,Yonko,"Character_315,Character_470,Character_448"
+Character_49,character,Thriller Bark,2,Revolutionaries,Character_167
+Character_50,character,Dressrosa,1,TragedyBond,Character_72
+Character_51,character,Fishman Island,1,CP0,Character_495
+Character_52,character,Alabasta,1,StrawHatDestiny,"Character_306,Character_399,Character_349"
+Character_53,character,Wano,2,AncientLore,Character_431
+Character_54,character,Whole Cake,1,TragedyBond,"Character_114,Character_303"
+Character_55,character,Impel Down,2,Warlords,Character_459
+Character_56,character,Marineford,1,Villains,Character_158
+Character_57,character,Sabaody,1,CelestialDragons,Character_37
+Character_58,character,Thriller Bark,1,Warlords,Character_72
+Character_59,character,Whole Cake,1,Myth,"Character_451,Character_263"
+Character_60,character,Punk Hazard,2,Villains,Character_455
+Character_61,character,Marineford,2,Allies,Character_262
+Character_62,character,Marineford,2,CP0,"Character_30,Character_31"
+Character_63,character,Whole Cake,2,CelestialDragons,Character_101
+Character_64,character,Enies Lobby,2,Myth,"Character_24,Character_397,Character_10"
+Character_65,character,Enies Lobby,2,Revolutionaries,"Character_61,Character_179"
+Character_66,character,Wano,2,StrawHatDestiny,Character_382
+Character_67,character,Punk Hazard,2,CP0,"Character_293,Character_83,Character_227"
+Character_68,character,Punk Hazard,1,Allies,"Character_414,Character_451"
+Character_69,character,Wano,2,StrawHats,Character_462
+Character_70,character,Enies Lobby,2,StrawHatDestiny,"Character_127,Character_363"
+Character_71,character,Whole Cake,1,AncientLore,"Character_52,Character_351"
+Character_72,character,Impel Down,1,AncientLore,Character_446
+Character_73,character,Whole Cake,1,Allies,"Character_297,Character_341"
+Character_74,character,Punk Hazard,1,Villains,"Character_215,Character_165"
+Character_75,character,Fishman Island,1,Allies,"Character_215,Character_322,Character_391"
+Character_76,character,Whole Cake,2,StrawHats,"Character_143,Character_235"
+Character_77,character,Whole Cake,2,Marines,"Character_76,Character_7,Character_261"
+Character_78,character,Whole Cake,1,Islands,"Character_437,Character_472"
+Character_79,character,Thriller Bark,2,Allies,"Character_346,Character_239,Character_249"
+Character_80,character,Final Saga,2,CelestialDragons,"Character_456,Character_224"
+Character_81,character,East Blue,2,Warlords,Character_403
+Character_82,character,Impel Down,1,Marines,"Character_222,Character_344,Character_43"
+Character_83,character,Sabaody,1,Warlords,"Character_20,Character_259,Character_397"
+Character_84,character,Impel Down,2,Yonko,"Character_91,Character_263"
+Character_85,character,Sabaody,2,Islands,"Character_312,Character_405"
+Character_86,character,Wano,2,CP0,"Character_480,Character_172"
+Character_87,character,Whole Cake,1,Allies,"Character_158,Character_367,Character_396"
+Character_88,character,Alabasta,2,TragedyBond,"Character_463,Character_171,Character_225"
+Character_89,character,Wano,2,Marines,"Character_448,Character_237"
+Character_90,character,Marineford,1,CelestialDragons,Character_155
+Character_91,character,Final Saga,2,Marines,"Character_221,Character_14"
+Character_92,character,Final Saga,1,Allies,"Character_71,Character_279"
+Character_93,character,Whole Cake,1,CP0,"Character_241,Character_261,Character_97"
+Character_94,character,Wano,2,Revolutionaries,"Character_19,Character_209,Character_332"
+Character_95,character,Sabaody,1,StrawHats,Character_153
+Character_96,character,Enies Lobby,1,Islands,Character_67
+Character_97,character,East Blue,1,StrawHats,"Character_92,Character_25"
+Character_98,character,Skypiea,2,Myth,"Character_331,Character_161"
+Character_99,character,Sabaody,1,Villains,"Character_128,Character_189"
+Character_100,character,Wano,2,Revolutionaries,"Character_375,Character_3,Character_112"
+Character_101,character,Dressrosa,2,CP0,"Character_200,Character_237"
+Character_102,character,Sabaody,2,StrawHats,"Character_59,Character_91"
+Character_103,character,East Blue,2,Villains,Character_104
+Character_104,character,Dressrosa,1,Warlords,"Character_129,Character_158,Character_60"
+Character_105,character,Thriller Bark,1,Warlords,"Character_266,Character_466,Character_197"
+Character_106,character,Final Saga,2,AncientLore,"Character_389,Character_259,Character_23"
+Character_107,character,Whole Cake,1,Islands,Character_18
+Character_108,character,Egghead,2,CP0,Character_158
+Character_109,character,Thriller Bark,2,CelestialDragons,Character_144
+Character_110,character,Alabasta,1,Revolutionaries,"Character_357,Character_70"
+Character_111,character,Egghead,2,StrawHats,Character_395
+Character_112,character,Skypiea,1,Yonko,"Character_76,Character_368,Character_174"
+Character_113,character,Skypiea,1,CP0,"Character_436,Character_234,Character_183"
+Character_114,character,Thriller Bark,2,Myth,"Character_3,Character_240,Character_458"
+Character_115,character,Alabasta,1,StrawHats,"Character_73,Character_209,Character_500"
+Character_116,character,Sabaody,1,Warlords,Character_380
+Character_117,character,East Blue,1,Islands,Character_134
+Character_118,character,Dressrosa,2,StrawHats,Character_374
+Character_119,character,Dressrosa,1,Allies,"Character_239,Character_247,Character_327"
+Character_120,character,Skypiea,1,Revolutionaries,Character_29
+Character_121,character,Thriller Bark,2,Yonko,Character_335
+Character_122,character,Alabasta,1,CelestialDragons,"Character_323,Character_113"
+Character_123,character,Egghead,1,Myth,"Character_211,Character_309,Character_10"
+Character_124,character,Dressrosa,1,Villains,Character_186
+Character_125,character,Punk Hazard,2,CelestialDragons,"Character_385,Character_99"
+Character_126,character,Final Saga,2,Myth,Character_247
+Character_127,character,Final Saga,1,Yonko,"Character_297,Character_215"
+Character_128,character,Whole Cake,1,Yonko,"Character_205,Character_463,Character_335"
+Character_129,character,Water 7,1,CP0,"Character_413,Character_61"
+Character_130,character,Wano,1,CP0,Character_354
+Character_131,character,Egghead,2,Revolutionaries,"Character_117,Character_170"
+Character_132,character,Skypiea,1,Yonko,Character_48
+Character_133,character,Water 7,2,Villains,"Character_331,Character_419"
+Character_134,character,Impel Down,1,Myth,"Character_28,Character_199,Character_461"
+Character_135,character,Skypiea,2,Allies,"Character_15,Character_21,Character_474"
+Character_136,character,Punk Hazard,1,AncientLore,"Character_88,Character_352"
+Character_137,character,Wano,1,Marines,"Character_398,Character_135,Character_293"
+Character_138,character,Alabasta,2,AncientLore,Character_243
+Character_139,character,Punk Hazard,1,AncientLore,"Character_457,Character_198,Character_80"
+Character_140,character,East Blue,1,CelestialDragons,Character_314
+Character_141,character,Skypiea,1,StrawHatDestiny,"Character_105,Character_354"
+Character_142,character,Impel Down,2,Revolutionaries,Character_255
+Character_143,character,Water 7,1,Yonko,"Character_452,Character_303,Character_499"
+Character_144,character,Sabaody,1,Islands,"Character_324,Character_335"
+Character_145,character,Alabasta,2,StrawHats,"Character_265,Character_85,Character_51"
+Character_146,character,Dressrosa,1,TragedyBond,"Character_406,Character_327,Character_350"
+Character_147,character,Dressrosa,2,Marines,"Character_373,Character_156,Character_281"
+Character_148,character,Fishman Island,2,AncientLore,Character_87
+Character_149,character,Impel Down,1,Villains,Character_350
+Character_150,character,Whole Cake,1,Islands,Character_291
+Character_151,character,Final Saga,1,Revolutionaries,"Character_51,Character_447,Character_210"
+Character_152,character,Egghead,1,StrawHatDestiny,Character_156
+Character_153,character,Dressrosa,2,Supernovas,"Character_198,Character_267,Character_460"
+Character_154,character,Thriller Bark,1,Supernovas,Character_167
+Character_155,character,Dressrosa,2,Myth,"Character_453,Character_367"
+Character_156,character,Egghead,2,Islands,Character_313
+Character_157,character,Sabaody,2,CP0,"Character_117,Character_478"
+Character_158,character,Final Saga,2,StrawHats,"Character_27,Character_132"
+Character_159,character,Final Saga,1,Revolutionaries,"Character_179,Character_285,Character_259"
+Character_160,character,Skypiea,2,CP0,Character_74
+Character_161,character,East Blue,1,Yonko,Character_379
+Character_162,character,Egghead,1,TragedyBond,Character_225
+Character_163,character,East Blue,1,CP0,Character_435
+Character_164,character,Sabaody,1,Supernovas,"Character_457,Character_343"
+Character_165,character,Enies Lobby,1,CP0,"Character_180,Character_239,Character_102"
+Character_166,character,Thriller Bark,1,Villains,"Character_94,Character_497"
+Character_167,character,Enies Lobby,1,TragedyBond,"Character_219,Character_396,Character_485"
+Character_168,character,East Blue,1,Myth,"Character_340,Character_439"
+Character_169,character,Dressrosa,1,Myth,Character_109
+Character_170,character,Punk Hazard,1,Marines,Character_112
+Character_171,character,Egghead,1,Myth,Character_298
+Character_172,character,Enies Lobby,1,Myth,Character_179
+Character_173,character,Dressrosa,1,Marines,"Character_318,Character_119,Character_413"
+Character_174,character,Punk Hazard,1,Marines,Character_392
+Character_175,character,Punk Hazard,1,AncientLore,Character_240
+Character_176,character,Wano,1,Myth,"Character_71,Character_307,Character_431"
+Character_177,character,Dressrosa,1,Revolutionaries,"Character_62,Character_119,Character_106"
+Character_178,character,Enies Lobby,2,StrawHats,Character_298
+Character_179,character,Wano,2,Yonko,"Character_318,Character_368"
+Character_180,character,Skypiea,2,Revolutionaries,"Character_327,Character_203"
+Character_181,character,Dressrosa,2,Islands,"Character_493,Character_274,Character_318"
+Character_182,character,East Blue,2,Allies,"Character_450,Character_85,Character_227"
+Character_183,character,Alabasta,1,Villains,"Character_10,Character_265,Character_110"
+Character_184,character,Punk Hazard,1,Revolutionaries,"Character_89,Character_466,Character_428"
+Character_185,character,Egghead,2,Villains,"Character_492,Character_274,Character_346"
+Character_186,character,Water 7,2,Allies,"Character_426,Character_159"
+Character_187,character,East Blue,1,Myth,"Character_189,Character_464"
+Character_188,character,Dressrosa,1,Villains,"Character_15,Character_418,Character_72"
+Character_189,character,Dressrosa,1,Marines,"Character_39,Character_100"
+Character_190,character,Enies Lobby,1,Marines,"Character_46,Character_136,Character_110"
+Character_191,character,Whole Cake,2,Yonko,"Character_395,Character_97"
+Character_192,character,Enies Lobby,1,Yonko,"Character_137,Character_187,Character_386"
+Character_193,character,Final Saga,2,Islands,Character_31
+Character_194,character,Enies Lobby,1,TragedyBond,"Character_167,Character_12,Character_491"
+Character_195,character,Dressrosa,2,Villains,"Character_44,Character_398,Character_205"
+Character_196,character,Alabasta,1,Villains,"Character_187,Character_340,Character_334"
+Character_197,character,Thriller Bark,2,Yonko,"Character_42,Character_231"
+Character_198,character,Skypiea,2,Islands,"Character_276,Character_35,Character_332"
+Character_199,character,Dressrosa,2,Villains,Character_170
+Character_200,character,Alabasta,1,CP0,"Character_5,Character_345,Character_325"
+Character_201,character,Water 7,2,Yonko,Character_422
+Character_202,character,Dressrosa,2,Villains,"Character_200,Character_369,Character_352"
+Character_203,character,Fishman Island,2,StrawHatDestiny,"Character_327,Character_200"
+Character_204,character,Alabasta,1,Warlords,Character_219
+Character_205,character,Dressrosa,1,StrawHats,"Character_8,Character_475,Character_4"
+Character_206,character,Alabasta,2,Villains,"Character_20,Character_256"
+Character_207,character,Skypiea,2,Myth,"Character_365,Character_329,Character_80"
+Character_208,character,Final Saga,2,Revolutionaries,Character_357
+Character_209,character,Impel Down,1,TragedyBond,"Character_454,Character_460"
+Character_210,character,Sabaody,1,TragedyBond,"Character_493,Character_231"
+Character_211,character,Marineford,2,Marines,"Character_341,Character_395,Character_276"
+Character_212,character,Egghead,1,Myth,Character_32
+Character_213,character,Punk Hazard,2,StrawHats,"Character_55,Character_166"
+Character_214,character,East Blue,1,CelestialDragons,Character_26
+Character_215,character,Skypiea,1,StrawHatDestiny,Character_57
+Character_216,character,Final Saga,1,StrawHatDestiny,"Character_344,Character_159,Character_123"
+Character_217,character,Fishman Island,1,Myth,"Character_132,Character_82"
+Character_218,character,Water 7,1,StrawHats,Character_336
+Character_219,character,Alabasta,1,Villains,Character_305
+Character_220,character,Sabaody,1,Warlords,"Character_491,Character_454,Character_302"
+Character_221,character,Marineford,1,StrawHatDestiny,Character_302
+Character_222,character,Wano,2,Allies,"Character_465,Character_479"
+Character_223,character,Wano,2,Warlords,"Character_129,Character_489"
+Character_224,character,Dressrosa,2,Islands,Character_105
+Character_225,character,Water 7,2,CP0,"Character_363,Character_342,Character_490"
+Character_226,character,Water 7,1,Marines,Character_343
+Character_227,character,Water 7,2,AncientLore,"Character_411,Character_418,Character_347"
+Character_228,character,Dressrosa,1,StrawHats,"Character_71,Character_328,Character_70"
+Character_229,character,Wano,1,AncientLore,"Character_160,Character_403,Character_287"
+Character_230,character,Water 7,2,StrawHatDestiny,Character_447
+Character_231,character,Punk Hazard,1,Villains,"Character_284,Character_407,Character_235"
+Character_232,character,Fishman Island,2,Revolutionaries,Character_127
+Character_233,character,Marineford,1,AncientLore,"Character_7,Character_169"
+Character_234,character,Egghead,1,Supernovas,"Character_466,Character_168"
+Character_235,character,Fishman Island,2,AncientLore,Character_98
+Character_236,character,Alabasta,2,AncientLore,"Character_80,Character_328"
+Character_237,character,East Blue,2,CP0,Character_185
+Character_238,character,Enies Lobby,2,Revolutionaries,"Character_271,Character_248"
+Character_239,character,Fishman Island,2,Marines,"Character_84,Character_469,Character_135"
+Character_240,character,Wano,2,Marines,Character_309
+Character_241,character,Punk Hazard,2,AncientLore,"Character_296,Character_117,Character_274"
+Character_242,character,East Blue,2,TragedyBond,"Character_138,Character_443"
+Character_243,character,East Blue,2,Islands,"Character_221,Character_313,Character_96"
+Character_244,character,Marineford,2,Marines,"Character_296,Character_123"
+Character_245,character,Egghead,1,AncientLore,"Character_493,Character_265,Character_378"
+Character_246,character,Whole Cake,1,Islands,"Character_470,Character_331,Character_249"
+Character_247,character,Fishman Island,1,AncientLore,"Character_444,Character_54"
+Character_248,character,Enies Lobby,1,Warlords,Character_186
+Character_249,character,Skypiea,2,Warlords,"Character_359,Character_154,Character_326"
+Character_250,character,Enies Lobby,2,CelestialDragons,"Character_21,Character_346"
+Character_251,character,Thriller Bark,2,Marines,"Character_244,Character_78"
+Character_252,character,Sabaody,1,CelestialDragons,Character_199
+Character_253,character,East Blue,2,AncientLore,"Character_57,Character_214"
+Character_254,character,Egghead,1,StrawHatDestiny,Character_183
+Character_255,character,Water 7,2,Allies,Character_21
+Character_256,character,Sabaody,1,Villains,Character_60
+Character_257,character,Wano,2,CP0,"Character_470,Character_54"
+Character_258,character,Dressrosa,2,Villains,"Character_43,Character_324,Character_325"
+Character_259,character,Alabasta,1,Revolutionaries,"Character_428,Character_409,Character_324"
+Character_260,character,Skypiea,1,Myth,"Character_314,Character_6,Character_278"
+Character_261,character,Whole Cake,1,Warlords,Character_82
+Character_262,character,Enies Lobby,2,TragedyBond,"Character_146,Character_162,Character_191"
+Character_263,character,Whole Cake,1,Yonko,Character_121
+Character_264,character,Dressrosa,1,Islands,"Character_343,Character_305"
+Character_265,character,Enies Lobby,2,Yonko,Character_350
+Character_266,character,Impel Down,1,Marines,"Character_51,Character_173"
+Character_267,character,Water 7,2,Marines,Character_456
+Character_268,character,Enies Lobby,1,Myth,"Character_339,Character_137,Character_117"
+Character_269,character,Egghead,1,Islands,"Character_197,Character_229,Character_429"
+Character_270,character,Egghead,1,CP0,"Character_41,Character_161,Character_395"
+Character_271,character,Enies Lobby,1,Myth,"Character_20,Character_479"
+Character_272,character,Dressrosa,2,StrawHats,"Character_458,Character_153,Character_461"
+Character_273,character,Impel Down,2,CP0,"Character_397,Character_395"
+Character_274,character,Impel Down,1,TragedyBond,"Character_263,Character_348,Character_320"
+Character_275,character,Fishman Island,1,Myth,"Character_410,Character_465"
+Character_276,character,Marineford,1,TragedyBond,"Character_450,Character_6"
+Character_277,character,Wano,2,StrawHatDestiny,Character_440
+Character_278,character,East Blue,2,TragedyBond,"Character_128,Character_499,Character_224"
+Character_279,character,Skypiea,1,AncientLore,"Character_40,Character_56"
+Character_280,character,Impel Down,1,Myth,"Character_293,Character_469,Character_363"
+Character_281,character,Thriller Bark,1,Revolutionaries,Character_112
+Character_282,character,Alabasta,1,CP0,Character_273
+Character_283,character,Dressrosa,1,Revolutionaries,"Character_147,Character_134"
+Character_284,character,Sabaody,2,Villains,"Character_386,Character_74,Character_402"
+Character_285,character,Whole Cake,1,Warlords,"Character_299,Character_117,Character_389"
+Character_286,character,Enies Lobby,1,Marines,Character_422
+Character_287,character,East Blue,1,Revolutionaries,"Character_22,Character_282"
+Character_288,character,Alabasta,2,AncientLore,"Character_32,Character_420"
+Character_289,character,Skypiea,2,StrawHats,"Character_390,Character_327"
+Character_290,character,Punk Hazard,1,Islands,"Character_411,Character_91"
+Character_291,character,Enies Lobby,1,Revolutionaries,"Character_401,Character_236,Character_343"
+Character_292,character,Final Saga,1,CelestialDragons,"Character_438,Character_175,Character_241"
+Character_293,character,Enies Lobby,1,Supernovas,Character_89
+Character_294,character,Marineford,2,Revolutionaries,"Character_295,Character_41"
+Character_295,character,Sabaody,2,AncientLore,Character_122
+Character_296,character,Sabaody,2,StrawHats,"Character_243,Character_394"
+Character_297,character,Impel Down,2,Islands,"Character_35,Character_29"
+Character_298,character,East Blue,2,CelestialDragons,"Character_473,Character_227,Character_158"
+Character_299,character,Sabaody,2,Allies,"Character_432,Character_178,Character_224"
+Character_300,character,Whole Cake,2,Myth,"Character_15,Character_181"
+Character_301,character,Sabaody,2,Revolutionaries,Character_380
+Character_302,character,East Blue,1,AncientLore,Character_26
+Character_303,character,Skypiea,1,CelestialDragons,Character_489
+Character_304,character,Water 7,2,Marines,"Character_184,Character_273"
+Character_305,character,Wano,1,StrawHats,Character_389
+Character_306,character,Final Saga,2,Myth,"Character_19,Character_201,Character_31"
+Character_307,character,Skypiea,2,Marines,Character_112
+Character_308,character,Final Saga,2,Warlords,"Character_268,Character_445,Character_286"
+Character_309,character,Impel Down,1,Revolutionaries,"Character_459,Character_475,Character_327"
+Character_310,character,Water 7,1,Revolutionaries,"Character_237,Character_2,Character_403"
+Character_311,character,Impel Down,2,Revolutionaries,"Character_126,Character_398"
+Character_312,character,Egghead,2,Villains,"Character_209,Character_11,Character_323"
+Character_313,character,Skypiea,2,Yonko,Character_267
+Character_314,character,Fishman Island,1,Allies,"Character_121,Character_61,Character_195"
+Character_315,character,Dressrosa,2,Revolutionaries,Character_113
+Character_316,character,Dressrosa,1,Yonko,"Character_398,Character_412"
+Character_317,character,Impel Down,2,Warlords,"Character_142,Character_422,Character_16"
+Character_318,character,Whole Cake,2,Supernovas,"Character_220,Character_495,Character_267"
+Character_319,character,Whole Cake,1,Myth,"Character_248,Character_226,Character_351"
+Character_320,character,Impel Down,2,StrawHatDestiny,"Character_157,Character_34,Character_190"
+Character_321,character,Punk Hazard,2,AncientLore,"Character_421,Character_269"
+Character_322,character,Water 7,2,Marines,"Character_199,Character_7"
+Character_323,character,Wano,2,Allies,"Character_73,Character_362,Character_135"
+Character_324,character,Sabaody,2,StrawHats,"Character_83,Character_351,Character_93"
+Character_325,character,Whole Cake,1,CP0,"Character_421,Character_393"
+Character_326,character,Wano,2,StrawHats,"Character_439,Character_211"
+Character_327,character,Whole Cake,1,Revolutionaries,"Character_108,Character_140,Character_106"
+Character_328,character,Impel Down,2,Revolutionaries,Character_99
+Character_329,character,Whole Cake,2,AncientLore,Character_353
+Character_330,character,Enies Lobby,2,Allies,"Character_435,Character_78,Character_370"
+Character_331,character,Wano,2,Yonko,Character_483
+Character_332,character,East Blue,2,Warlords,Character_494
+Character_333,character,Whole Cake,2,TragedyBond,"Character_439,Character_238,Character_305"
+Character_334,character,Water 7,1,Islands,"Character_43,Character_329"
+Character_335,character,Sabaody,2,Villains,Character_279
+Character_336,character,Sabaody,2,CelestialDragons,"Character_327,Character_198"
+Character_337,character,Marineford,1,Warlords,Character_399
+Character_338,character,Whole Cake,1,Myth,"Character_205,Character_303"
+Character_339,character,Enies Lobby,2,Supernovas,Character_184
+Character_340,character,Sabaody,2,Revolutionaries,"Character_157,Character_78,Character_30"
+Character_341,character,Punk Hazard,1,Myth,Character_89
+Character_342,character,Marineford,1,AncientLore,"Character_331,Character_401"
+Character_343,character,Enies Lobby,2,TragedyBond,"Character_386,Character_414,Character_384"
+Character_344,character,Thriller Bark,1,Supernovas,"Character_26,Character_251"
+Character_345,character,Enies Lobby,2,StrawHatDestiny,"Character_227,Character_82"
+Character_346,character,Enies Lobby,1,Allies,"Character_44,Character_89"
+Character_347,character,Sabaody,2,Yonko,"Character_160,Character_304,Character_166"
+Character_348,character,Wano,2,Marines,Character_58
+Character_349,character,Dressrosa,1,StrawHats,"Character_428,Character_314,Character_43"
+Character_350,character,Fishman Island,1,CP0,Character_313
+Character_351,character,Punk Hazard,2,CelestialDragons,"Character_235,Character_345,Character_84"
+Character_352,character,Wano,2,CelestialDragons,"Character_237,Character_32"
+Character_353,character,Alabasta,1,Supernovas,"Character_275,Character_143,Character_290"
+Character_354,character,Water 7,2,Warlords,Character_171
+Character_355,character,Final Saga,2,CelestialDragons,Character_247
+Character_356,character,Alabasta,2,StrawHatDestiny,"Character_40,Character_372"
+Character_357,character,Wano,1,CelestialDragons,"Character_342,Character_123"
+Character_358,character,Impel Down,1,StrawHats,"Character_221,Character_280"
+Character_359,character,Egghead,2,StrawHats,"Character_317,Character_469,Character_445"
+Character_360,character,Punk Hazard,1,StrawHatDestiny,Character_446
+Character_361,character,Wano,1,StrawHatDestiny,"Character_53,Character_135"
+Character_362,character,Wano,1,CP0,Character_20
+Character_363,character,Whole Cake,2,CelestialDragons,"Character_48,Character_24,Character_100"
+Character_364,character,Whole Cake,2,Villains,Character_26
+Character_365,character,Final Saga,1,Supernovas,"Character_337,Character_269,Character_475"
+Character_366,character,Whole Cake,2,CelestialDragons,Character_368
+Character_367,character,Marineford,1,StrawHatDestiny,"Character_229,Character_183"
+Character_368,character,Marineford,2,TragedyBond,Character_140
+Character_369,character,Dressrosa,1,Revolutionaries,"Character_479,Character_178,Character_299"
+Character_370,character,Enies Lobby,1,Revolutionaries,Character_206
+Character_371,character,East Blue,1,CelestialDragons,"Character_238,Character_486"
+Character_372,character,Final Saga,2,CelestialDragons,"Character_237,Character_319,Character_26"
+Character_373,character,Final Saga,1,Yonko,"Character_17,Character_364"
+Character_374,character,Enies Lobby,2,Villains,"Character_307,Character_445,Character_278"
+Character_375,character,Impel Down,2,CelestialDragons,"Character_287,Character_466,Character_180"
+Character_376,character,Dressrosa,1,Yonko,"Character_473,Character_198"
+Character_377,character,Impel Down,2,Myth,"Character_15,Character_250"
+Character_378,character,Final Saga,2,Revolutionaries,"Character_241,Character_57"
+Character_379,character,Sabaody,2,CP0,"Character_173,Character_233"
+Character_380,character,Punk Hazard,2,StrawHatDestiny,Character_396
+Character_381,character,Thriller Bark,1,Allies,"Character_169,Character_188"
+Character_382,character,Enies Lobby,2,AncientLore,"Character_310,Character_110,Character_142"
+Character_383,character,Skypiea,2,Supernovas,"Character_423,Character_102,Character_47"
+Character_384,character,Dressrosa,1,CelestialDragons,"Character_9,Character_199,Character_15"
+Character_385,character,Skypiea,2,Yonko,Character_234
+Character_386,character,Sabaody,2,Supernovas,"Character_277,Character_201"
+Character_387,character,Final Saga,1,Yonko,"Character_130,Character_3"
+Character_388,character,Wano,2,Supernovas,"Character_95,Character_407,Character_272"
+Character_389,character,Punk Hazard,1,Islands,"Character_83,Character_423,Character_18"
+Character_390,character,Fishman Island,1,Warlords,Character_328
+Character_391,character,Enies Lobby,2,Revolutionaries,"Character_28,Character_108"
+Character_392,character,Fishman Island,1,Warlords,"Character_206,Character_255,Character_274"
+Character_393,character,Impel Down,2,Villains,"Character_116,Character_414,Character_274"
+Character_394,character,East Blue,1,Allies,Character_102
+Character_395,character,Final Saga,2,Revolutionaries,"Character_388,Character_357"
+Character_396,character,Thriller Bark,2,Myth,"Character_292,Character_357,Character_376"
+Character_397,character,Dressrosa,2,Yonko,"Character_205,Character_152,Character_65"
+Character_398,character,Thriller Bark,1,Warlords,"Character_155,Character_418,Character_158"
+Character_399,character,Skypiea,1,TragedyBond,"Character_394,Character_192"
+Character_400,character,Dressrosa,2,CP0,"Character_352,Character_382"
+Character_401,character,Marineford,1,TragedyBond,Character_115
+Character_402,character,Marineford,1,CelestialDragons,"Character_410,Character_66,Character_429"
+Character_403,character,Impel Down,2,Supernovas,Character_413
+Character_404,character,Enies Lobby,2,Islands,Character_162
+Character_405,character,Enies Lobby,2,AncientLore,Character_135
+Character_406,character,Enies Lobby,2,Allies,"Character_306,Character_405,Character_338"
+Character_407,character,Sabaody,1,Revolutionaries,Character_202
+Character_408,character,Dressrosa,1,CP0,"Character_205,Character_203"
+Character_409,character,East Blue,2,Revolutionaries,"Character_277,Character_432,Character_232"
+Character_410,character,Punk Hazard,2,Islands,Character_191
+Character_411,character,Final Saga,1,Allies,"Character_119,Character_247"
+Character_412,character,Skypiea,2,CP0,Character_410
+Character_413,character,Sabaody,2,TragedyBond,"Character_284,Character_204"
+Character_414,character,Alabasta,1,Revolutionaries,Character_492
+Character_415,character,East Blue,1,Revolutionaries,"Character_257,Character_187,Character_91"
+Character_416,character,Skypiea,1,Supernovas,"Character_177,Character_492,Character_308"
+Character_417,character,Impel Down,2,Myth,"Character_475,Character_294"
+Character_418,character,Marineford,1,Myth,"Character_285,Character_70,Character_188"
+Character_419,character,East Blue,1,CP0,Character_385
+Character_420,character,Dressrosa,2,Villains,"Character_158,Character_292"
+Character_421,character,Egghead,1,Warlords,"Character_229,Character_286,Character_31"
+Character_422,character,Enies Lobby,2,Marines,Character_90
+Character_423,character,Fishman Island,1,StrawHatDestiny,Character_176
+Character_424,character,Impel Down,2,StrawHats,Character_43
+Character_425,character,Impel Down,2,Revolutionaries,"Character_163,Character_133"
+Character_426,character,Egghead,1,AncientLore,"Character_80,Character_150,Character_395"
+Character_427,character,Sabaody,2,StrawHatDestiny,"Character_99,Character_490"
+Character_428,character,Water 7,2,Yonko,"Character_276,Character_329,Character_38"
+Character_429,character,Whole Cake,1,CP0,Character_39
+Character_430,character,Dressrosa,2,CP0,Character_70
+Character_431,character,Sabaody,2,Allies,"Character_123,Character_215,Character_389"
+Character_432,character,Wano,2,CP0,"Character_147,Character_479"
+Character_433,character,Final Saga,2,CP0,"Character_37,Character_239,Character_194"
+Character_434,character,East Blue,2,Islands,Character_89
+Character_435,character,Skypiea,1,Warlords,"Character_482,Character_273,Character_335"
+Character_436,character,Marineford,1,Supernovas,"Character_347,Character_402,Character_256"
+Character_437,character,Skypiea,2,Villains,"Character_324,Character_239"
+Character_438,character,Egghead,2,StrawHatDestiny,"Character_476,Character_230,Character_75"
+Character_439,character,Dressrosa,1,Allies,"Character_119,Character_265"
+Character_440,character,Wano,1,Islands,Character_228
+Character_441,character,Marineford,1,Islands,"Character_382,Character_408,Character_153"
+Character_442,character,Dressrosa,1,Marines,Character_412
+Character_443,character,Final Saga,1,Villains,"Character_208,Character_120"
+Character_444,character,Water 7,2,StrawHatDestiny,Character_316
+Character_445,character,Thriller Bark,2,StrawHats,"Character_1,Character_56"
+Character_446,character,Impel Down,1,Supernovas,"Character_70,Character_241"
+Character_447,character,Alabasta,1,StrawHats,Character_211
+Character_448,character,Wano,2,AncientLore,"Character_290,Character_201"
+Character_449,character,Enies Lobby,2,Allies,"Character_299,Character_405"
+Character_450,character,Enies Lobby,1,Myth,Character_247
+Character_451,character,Whole Cake,2,AncientLore,"Character_28,Character_478,Character_41"
+Character_452,character,Final Saga,1,AncientLore,Character_75
+Character_453,character,Wano,2,Yonko,Character_335
+Character_454,character,Final Saga,2,Allies,Character_363
+Character_455,character,Fishman Island,2,TragedyBond,Character_321
+Character_456,character,Alabasta,2,Allies,Character_139
+Character_457,character,Thriller Bark,1,Allies,Character_262
+Character_458,character,Enies Lobby,2,StrawHatDestiny,Character_132
+Character_459,character,Skypiea,2,Revolutionaries,"Character_99,Character_322"
+Character_460,character,Dressrosa,2,StrawHats,"Character_367,Character_314"
+Character_461,character,Final Saga,2,Islands,Character_147
+Character_462,character,East Blue,1,Villains,Character_279
+Character_463,character,Alabasta,2,Myth,"Character_383,Character_120"
+Character_464,character,Egghead,2,Islands,Character_478
+Character_465,character,Sabaody,2,StrawHats,Character_94
+Character_466,character,Impel Down,2,Islands,Character_340
+Character_467,character,Enies Lobby,2,StrawHatDestiny,Character_388
+Character_468,character,Sabaody,2,StrawHatDestiny,Character_62
+Character_469,character,Marineford,2,StrawHatDestiny,"Character_473,Character_67,Character_89"
+Character_470,character,Alabasta,2,Warlords,"Character_385,Character_205"
+Character_471,character,East Blue,1,Allies,"Character_396,Character_295,Character_462"
+Character_472,character,Enies Lobby,2,StrawHatDestiny,"Character_175,Character_392,Character_323"
+Character_473,character,Skypiea,1,Yonko,Character_286
+Character_474,character,Fishman Island,2,Yonko,Character_54
+Character_475,character,Egghead,2,CelestialDragons,"Character_108,Character_234"
+Character_476,character,Water 7,2,AncientLore,"Character_407,Character_84"
+Character_477,character,Egghead,2,Revolutionaries,"Character_404,Character_496,Character_344"
+Character_478,character,Punk Hazard,2,Supernovas,"Character_145,Character_413"
+Character_479,character,Skypiea,1,StrawHatDestiny,"Character_410,Character_29"
+Character_480,character,Thriller Bark,1,Warlords,"Character_23,Character_458"
+Character_481,character,Whole Cake,1,Myth,"Character_418,Character_63"
+Character_482,character,Fishman Island,2,Villains,"Character_62,Character_355"
+Character_483,character,Impel Down,2,Revolutionaries,"Character_342,Character_27"
+Character_484,character,Marineford,2,Supernovas,"Character_293,Character_116,Character_384"
+Character_485,character,Fishman Island,2,Villains,"Character_89,Character_433,Character_261"
+Character_486,character,Alabasta,1,Villains,"Character_149,Character_127"
+Character_487,character,Wano,1,StrawHatDestiny,"Character_499,Character_431,Character_10"
+Character_488,character,Punk Hazard,2,Allies,Character_417
+Character_489,character,Dressrosa,2,StrawHatDestiny,Character_133
+Character_490,character,Water 7,1,Yonko,"Character_273,Character_442"
+Character_491,character,Final Saga,2,Villains,Character_67
+Character_492,character,Punk Hazard,2,Yonko,"Character_107,Character_152"
+Character_493,character,Egghead,2,Myth,Character_103
+Character_494,character,Wano,2,AncientLore,"Character_135,Character_443"
+Character_495,character,Water 7,1,Myth,"Character_100,Character_27,Character_412"
+Character_496,character,East Blue,1,CP0,"Character_447,Character_348"
+Character_497,character,Sabaody,2,CP0,Character_18
+Character_498,character,Punk Hazard,1,Yonko,"Character_345,Character_32,Character_259"
+Character_499,character,Fishman Island,1,TragedyBond,"Character_116,Character_334"
+Character_500,character,Punk Hazard,1,Yonko,"Character_147,Character_285,Character_339"
+Event_1,event,Water 7,2,CelestialDragons,"Character_235,Character_126"
+Event_2,event,Thriller Bark,1,StrawHatDestiny,"Character_457,Character_358"
+Event_3,event,Marineford,2,Islands,Character_54
+Event_4,event,Wano,2,StrawHatDestiny,Character_191
+Event_5,event,Thriller Bark,2,Warlords,"Character_463,Character_33,Character_491"
+Event_6,event,Water 7,2,Supernovas,Character_229
+Event_7,event,Sabaody,1,Warlords,"Character_256,Character_144,Character_136"
+Event_8,event,Enies Lobby,1,Yonko,"Character_90,Character_346"
+Event_9,event,Skypiea,2,Revolutionaries,"Character_334,Character_21,Character_249"
+Event_10,event,Dressrosa,2,Islands,"Character_170,Character_400,Character_332"
+Event_11,event,Alabasta,1,Myth,"Character_387,Character_156"
+Event_12,event,Water 7,1,CP0,"Character_7,Character_355"
+Event_13,event,East Blue,2,Islands,Character_246
+Event_14,event,Whole Cake,1,CelestialDragons,"Character_356,Character_366,Character_429"
+Event_15,event,Enies Lobby,1,Marines,Character_380
+Event_16,event,Whole Cake,1,Revolutionaries,"Character_91,Character_194"
+Event_17,event,Sabaody,1,StrawHatDestiny,"Character_387,Character_137"
+Event_18,event,Punk Hazard,1,StrawHats,Character_187
+Event_19,event,Punk Hazard,1,Myth,Character_339
+Event_20,event,Enies Lobby,1,Allies,"Character_407,Character_281,Character_14"
+Event_21,event,Enies Lobby,2,Islands,"Character_420,Character_272"
+Event_22,event,Thriller Bark,2,StrawHatDestiny,"Character_481,Character_335,Character_367"
+Event_23,event,Sabaody,2,Yonko,"Character_221,Character_140,Character_243"
+Event_24,event,Whole Cake,1,Revolutionaries,Character_65
+Event_25,event,Alabasta,1,Yonko,Character_357
+Event_26,event,Skypiea,2,Warlords,"Character_370,Character_387,Character_239"
+Event_27,event,Egghead,1,CP0,"Character_458,Character_257,Character_111"
+Event_28,event,Sabaody,1,AncientLore,Character_298
+Event_29,event,Thriller Bark,1,Warlords,"Character_345,Character_225,Character_71"
+Event_30,event,Whole Cake,2,AncientLore,"Character_60,Character_359"
+Event_31,event,Marineford,1,Warlords,"Character_177,Character_212"
+Event_32,event,Whole Cake,1,AncientLore,"Character_124,Character_150"
+Event_33,event,Thriller Bark,1,AncientLore,Character_290
+Event_34,event,Skypiea,1,Islands,"Character_106,Character_40"
+Event_35,event,Marineford,2,Allies,"Character_292,Character_310"
+Event_36,event,Alabasta,1,Villains,"Character_129,Character_74,Character_265"
+Event_37,event,Thriller Bark,2,AncientLore,"Character_230,Character_301,Character_489"
+Event_38,event,Punk Hazard,2,Supernovas,"Character_139,Character_239,Character_470"
+Event_39,event,Skypiea,2,Myth,Character_281
+Event_40,event,Impel Down,1,StrawHatDestiny,Character_128
+Event_41,event,Egghead,1,CP0,"Character_427,Character_467,Character_239"
+Event_42,event,Egghead,1,Allies,"Character_223,Character_347,Character_167"
+Event_43,event,Alabasta,1,CelestialDragons,Character_352
+Event_44,event,Water 7,1,Villains,"Character_47,Character_70"
+Event_45,event,Skypiea,1,StrawHatDestiny,"Character_142,Character_302,Character_346"
+Event_46,event,Enies Lobby,1,Villains,"Character_223,Character_44"
+Event_47,event,Whole Cake,1,Villains,"Character_311,Character_292"
+Event_48,event,Whole Cake,1,Supernovas,Character_241
+Event_49,event,Fishman Island,2,Revolutionaries,"Character_213,Character_94,Character_196"
+Event_50,event,Impel Down,1,Villains,"Character_400,Character_25"
+Event_51,event,Thriller Bark,1,Revolutionaries,Character_143
+Event_52,event,Enies Lobby,2,Myth,"Character_255,Character_488"
+Event_53,event,Punk Hazard,1,Myth,"Character_261,Character_142"
+Event_54,event,Skypiea,2,StrawHatDestiny,Character_498
+Event_55,event,Marineford,1,CP0,"Character_52,Character_386"
+Event_56,event,Thriller Bark,1,Myth,Character_262
+Event_57,event,Punk Hazard,1,Marines,Character_96
+Event_58,event,Punk Hazard,2,Warlords,"Character_496,Character_426,Character_269"
+Event_59,event,Thriller Bark,1,Yonko,Character_189
+Event_60,event,Marineford,1,Allies,"Character_272,Character_208"
+Event_61,event,Egghead,1,Villains,"Character_329,Character_477,Character_454"
+Event_62,event,Impel Down,1,CelestialDragons,Character_409
+Event_63,event,Skypiea,2,Marines,"Character_251,Character_237,Character_90"
+Event_64,event,Enies Lobby,1,Warlords,Character_226
+Event_65,event,Skypiea,1,Warlords,"Character_312,Character_433,Character_173"
+Event_66,event,Dressrosa,2,Allies,"Character_27,Character_238"
+Event_67,event,Alabasta,1,CP0,"Character_305,Character_135"
+Event_68,event,Thriller Bark,2,AncientLore,"Character_66,Character_107"
+Event_69,event,Impel Down,1,TragedyBond,"Character_259,Character_56,Character_99"
+Event_70,event,Skypiea,2,Myth,Character_456
+Event_71,event,East Blue,1,Supernovas,"Character_92,Character_20"
+Event_72,event,Final Saga,1,Marines,"Character_143,Character_363"
+Event_73,event,East Blue,2,Supernovas,"Character_212,Character_31"
+Event_74,event,Water 7,1,Marines,"Character_255,Character_378"
+Event_75,event,East Blue,2,TragedyBond,"Character_350,Character_286,Character_110"
+Event_76,event,Dressrosa,1,Allies,Character_260
+Event_77,event,Wano,1,StrawHatDestiny,"Character_331,Character_220"
+Event_78,event,Enies Lobby,2,Myth,"Character_325,Character_59"
+Event_79,event,Final Saga,2,CP0,"Character_390,Character_315,Character_497"
+Event_80,event,Impel Down,2,Revolutionaries,"Character_296,Character_18"
+Event_81,event,Marineford,2,Revolutionaries,"Character_80,Character_440,Character_325"
+Event_82,event,Final Saga,1,TragedyBond,Character_286
+Event_83,event,Egghead,1,AncientLore,Character_311
+Event_84,event,Final Saga,2,TragedyBond,"Character_156,Character_199,Character_127"
+Event_85,event,East Blue,2,Revolutionaries,"Character_279,Character_81"
+Event_86,event,Final Saga,2,StrawHatDestiny,Character_223
+Event_87,event,Thriller Bark,2,StrawHatDestiny,"Character_56,Character_122,Character_408"
+Event_88,event,Enies Lobby,1,Marines,Character_4
+Event_89,event,East Blue,2,StrawHatDestiny,"Character_61,Character_435,Character_389"
+Event_90,event,Egghead,1,CelestialDragons,"Character_334,Character_162,Character_194"
+Event_91,event,Egghead,2,StrawHatDestiny,"Character_414,Character_120"
+Event_92,event,Marineford,1,CP0,"Character_345,Character_336,Character_18"
+Event_93,event,Impel Down,1,Yonko,"Character_7,Character_50"
+Event_94,event,Wano,1,Revolutionaries,Character_405
+Event_95,event,Egghead,1,Myth,"Character_414,Character_11"
+Event_96,event,Enies Lobby,2,Myth,Character_94
+Event_97,event,Water 7,1,Revolutionaries,"Character_458,Character_350,Character_391"
+Event_98,event,Alabasta,2,StrawHats,"Character_108,Character_252"
+Event_99,event,Punk Hazard,2,Yonko,Character_153
+Event_100,event,Dressrosa,2,Villains,"Character_450,Character_45"
+Event_101,event,East Blue,1,CelestialDragons,"Character_150,Character_12,Character_294"
+Event_102,event,Final Saga,2,Warlords,"Character_104,Character_438"
+Event_103,event,Dressrosa,2,Revolutionaries,"Character_182,Character_152"
+Event_104,event,Skypiea,1,Islands,"Character_496,Character_21,Character_294"
+Event_105,event,Skypiea,2,Myth,"Character_75,Character_429,Character_448"
+Event_106,event,Alabasta,2,AncientLore,Character_301
+Event_107,event,Thriller Bark,1,Yonko,"Character_190,Character_118"
+Event_108,event,Marineford,2,Myth,"Character_98,Character_384"
+Event_109,event,Thriller Bark,1,CelestialDragons,"Character_76,Character_317"
+Event_110,event,Thriller Bark,1,StrawHats,Character_198
+Event_111,event,Final Saga,2,AncientLore,Character_218
+Event_112,event,Alabasta,2,StrawHats,Character_482
+Event_113,event,Impel Down,1,StrawHatDestiny,"Character_177,Character_185,Character_16"
+Event_114,event,Alabasta,2,Allies,Character_200
+Event_115,event,Sabaody,2,Myth,"Character_318,Character_466"
+Event_116,event,Egghead,1,CP0,"Character_331,Character_404,Character_193"
+Event_117,event,Whole Cake,1,Yonko,Character_58
+Event_118,event,Thriller Bark,2,TragedyBond,"Character_9,Character_376,Character_201"
+Event_119,event,Impel Down,1,Villains,"Character_455,Character_488"
+Event_120,event,Thriller Bark,2,Supernovas,"Character_247,Character_380,Character_489"
+Event_121,event,Skypiea,2,Marines,"Character_155,Character_369,Character_279"
+Event_122,event,Skypiea,2,TragedyBond,"Character_446,Character_78,Character_354"
+Event_123,event,Fishman Island,2,Marines,"Character_480,Character_283"
+Event_124,event,Wano,1,Villains,Character_141
+Event_125,event,Skypiea,1,AncientLore,"Character_196,Character_460"
+Event_126,event,Impel Down,1,Revolutionaries,"Character_44,Character_366,Character_443"
+Event_127,event,Sabaody,1,Allies,"Character_208,Character_382,Character_210"
+Event_128,event,Water 7,1,Supernovas,"Character_222,Character_441,Character_14"
+Event_129,event,Impel Down,1,StrawHatDestiny,"Character_293,Character_378"
+Event_130,event,Wano,2,Myth,"Character_332,Character_159"
+Event_131,event,Water 7,2,Allies,"Character_403,Character_481,Character_458"
+Event_132,event,Punk Hazard,2,Marines,"Character_347,Character_59"
+Event_133,event,Dressrosa,1,Warlords,Character_248
+Event_134,event,Impel Down,1,Villains,"Character_449,Character_420"
+Event_135,event,Final Saga,2,TragedyBond,"Character_25,Character_66"
+Event_136,event,Fishman Island,1,Islands,Character_184
+Event_137,event,Sabaody,1,Villains,"Character_453,Character_191,Character_486"
+Event_138,event,Alabasta,2,Supernovas,Character_33
+Event_139,event,Marineford,2,Marines,"Character_205,Character_481,Character_73"
+Event_140,event,Dressrosa,1,Warlords,"Character_310,Character_115,Character_158"
+Event_141,event,Fishman Island,2,Warlords,Character_180
+Event_142,event,Thriller Bark,2,Allies,"Character_460,Character_367,Character_10"
+Event_143,event,Wano,2,Supernovas,Character_370
+Event_144,event,Enies Lobby,1,Revolutionaries,"Character_147,Character_492"
+Event_145,event,Dressrosa,2,StrawHatDestiny,"Character_151,Character_407,Character_55"
+Event_146,event,Thriller Bark,1,CP0,"Character_213,Character_333"
+Event_147,event,Final Saga,2,Villains,"Character_64,Character_342"
+Event_148,event,East Blue,1,StrawHatDestiny,"Character_169,Character_321,Character_442"
+Event_149,event,Dressrosa,1,AncientLore,"Character_15,Character_416"
+Event_150,event,Skypiea,2,Supernovas,"Character_472,Character_242"
+Event_151,event,Wano,1,Revolutionaries,"Character_360,Character_217,Character_203"
+Event_152,event,Final Saga,2,StrawHats,"Character_496,Character_405"
+Event_153,event,Enies Lobby,1,Marines,"Character_362,Character_165,Character_185"
+Event_154,event,Punk Hazard,1,Yonko,"Character_17,Character_85,Character_335"
+Event_155,event,Whole Cake,1,AncientLore,Character_174
+Event_156,event,Whole Cake,2,Supernovas,"Character_490,Character_458"
+Event_157,event,Whole Cake,1,CP0,"Character_360,Character_277,Character_400"
+Event_158,event,Impel Down,2,StrawHatDestiny,"Character_339,Character_107"
+Event_159,event,Thriller Bark,1,Warlords,Character_96
+Event_160,event,Water 7,2,CelestialDragons,"Character_205,Character_300"
+Event_161,event,Impel Down,2,CelestialDragons,"Character_23,Character_396"
+Event_162,event,Final Saga,2,AncientLore,"Character_201,Character_144,Character_108"
+Event_163,event,Punk Hazard,2,Supernovas,"Character_178,Character_225,Character_100"
+Event_164,event,Sabaody,1,AncientLore,Character_456
+Event_165,event,Alabasta,2,AncientLore,"Character_280,Character_141"
+Event_166,event,Wano,1,Marines,"Character_274,Character_255,Character_122"
+Event_167,event,Fishman Island,1,Warlords,"Character_342,Character_312,Character_305"
+Event_168,event,Water 7,1,Allies,"Character_185,Character_373,Character_59"
+Event_169,event,Fishman Island,2,Villains,"Character_270,Character_214"
+Event_170,event,Impel Down,2,AncientLore,"Character_75,Character_195,Character_86"
+Event_171,event,Enies Lobby,1,Warlords,"Character_244,Character_393"
+Event_172,event,Egghead,1,Revolutionaries,"Character_85,Character_49"
+Event_173,event,Skypiea,2,Warlords,"Character_449,Character_5"
+Event_174,event,East Blue,1,Warlords,"Character_63,Character_192"
+Event_175,event,Final Saga,1,AncientLore,"Character_117,Character_316,Character_109"
+Event_176,event,Marineford,2,StrawHats,"Character_289,Character_467,Character_28"
+Event_177,event,Water 7,1,CelestialDragons,Character_54
+Event_178,event,Water 7,2,AncientLore,Character_439
+Event_179,event,Whole Cake,1,Marines,Character_143
+Event_180,event,Final Saga,2,Yonko,"Character_14,Character_169,Character_142"
+Event_181,event,Water 7,1,CP0,"Character_104,Character_123"
+Event_182,event,Marineford,2,Villains,"Character_397,Character_120"
+Event_183,event,East Blue,2,Revolutionaries,Character_406
+Event_184,event,Sabaody,1,CelestialDragons,"Character_245,Character_61,Character_438"
+Event_185,event,Wano,1,StrawHatDestiny,"Character_420,Character_375"
+Event_186,event,Marineford,2,Supernovas,"Character_70,Character_111"
+Event_187,event,East Blue,1,StrawHatDestiny,Character_78
+Event_188,event,Water 7,1,Supernovas,"Character_315,Character_141"
+Event_189,event,Alabasta,2,StrawHats,"Character_133,Character_241"
+Event_190,event,East Blue,2,StrawHatDestiny,"Character_277,Character_390"
+Event_191,event,Skypiea,2,CelestialDragons,"Character_105,Character_228,Character_338"
+Event_192,event,Final Saga,1,CelestialDragons,"Character_14,Character_253,Character_79"
+Event_193,event,Punk Hazard,1,Villains,"Character_57,Character_208"
+Event_194,event,Skypiea,1,Revolutionaries,"Character_442,Character_174,Character_369"
+Event_195,event,Enies Lobby,1,CP0,"Character_368,Character_59"
+Event_196,event,Enies Lobby,1,AncientLore,Character_332
+Event_197,event,Skypiea,1,Villains,Character_3
+Event_198,event,Dressrosa,2,Allies,Character_137
+Event_199,event,Fishman Island,2,Revolutionaries,"Character_289,Character_215,Character_119"
+Event_200,event,Skypiea,1,Supernovas,"Character_379,Character_167,Character_55"
+Event_201,event,Impel Down,1,Revolutionaries,"Character_217,Character_81"
+Event_202,event,Enies Lobby,2,AncientLore,"Character_36,Character_63"
+Event_203,event,Water 7,2,Myth,Character_57
+Event_204,event,Punk Hazard,2,Yonko,Character_164
+Event_205,event,East Blue,1,Myth,"Character_35,Character_252,Character_246"
+Event_206,event,Impel Down,1,Yonko,"Character_98,Character_498"
+Event_207,event,Wano,2,TragedyBond,Character_37
+Event_208,event,Whole Cake,2,Warlords,"Character_165,Character_490"
+Event_209,event,Dressrosa,1,TragedyBond,"Character_405,Character_89"
+Event_210,event,Sabaody,1,Villains,"Character_317,Character_310"
+Event_211,event,Wano,1,Villains,"Character_436,Character_488"
+Event_212,event,Skypiea,2,AncientLore,"Character_48,Character_466"
+Event_213,event,Water 7,1,Myth,Character_177
+Event_214,event,Final Saga,1,Supernovas,Character_231
+Event_215,event,Sabaody,2,StrawHats,"Character_226,Character_326,Character_252"
+Event_216,event,Impel Down,2,Islands,Character_315
+Event_217,event,Sabaody,1,Marines,"Character_163,Character_280,Character_90"
+Event_218,event,Enies Lobby,2,Allies,"Character_285,Character_266,Character_447"
+Event_219,event,Enies Lobby,2,Revolutionaries,"Character_135,Character_397,Character_306"
+Event_220,event,Dressrosa,1,StrawHatDestiny,"Character_189,Character_449"
+Event_221,event,Enies Lobby,2,Revolutionaries,"Character_392,Character_420"
+Event_222,event,Dressrosa,1,CelestialDragons,"Character_403,Character_410,Character_166"
+Event_223,event,Water 7,2,Myth,"Character_468,Character_397"
+Event_224,event,Skypiea,2,StrawHatDestiny,"Character_149,Character_260,Character_358"
+Event_225,event,Egghead,2,CelestialDragons,Character_409
+Event_226,event,Wano,1,StrawHats,"Character_440,Character_279"
+Event_227,event,Skypiea,1,Allies,"Character_198,Character_169,Character_67"
+Event_228,event,Sabaody,1,Marines,Character_117
+Event_229,event,Whole Cake,1,TragedyBond,Character_225
+Event_230,event,Water 7,2,Supernovas,"Character_313,Character_17"
+Event_231,event,Whole Cake,1,Warlords,Character_185
+Event_232,event,Marineford,2,AncientLore,Character_468
+Event_233,event,Marineford,1,Warlords,"Character_47,Character_167"
+Event_234,event,Wano,2,Islands,Character_116
+Event_235,event,Enies Lobby,2,StrawHats,"Character_290,Character_156,Character_152"
+Event_236,event,Water 7,1,Villains,"Character_199,Character_106,Character_95"
+Event_237,event,Impel Down,2,Marines,"Character_216,Character_130,Character_218"
+Event_238,event,Skypiea,2,Yonko,"Character_408,Character_107"
+Event_239,event,Wano,2,Allies,"Character_203,Character_441"
+Event_240,event,Enies Lobby,2,CP0,"Character_60,Character_4"
+Event_241,event,Punk Hazard,1,Allies,Character_192
+Event_242,event,Water 7,2,Marines,"Character_260,Character_209,Character_396"
+Event_243,event,Skypiea,2,CP0,"Character_116,Character_360"
+Event_244,event,Punk Hazard,1,Allies,Character_264
+Event_245,event,Dressrosa,2,CP0,"Character_292,Character_91"
+Event_246,event,Fishman Island,1,Villains,"Character_419,Character_394"
+Event_247,event,Skypiea,1,Marines,"Character_191,Character_189"
+Event_248,event,Final Saga,1,Warlords,"Character_10,Character_99"
+Event_249,event,Alabasta,2,TragedyBond,Character_254
+Event_250,event,Skypiea,2,AncientLore,"Character_348,Character_428"
+Event_251,event,Whole Cake,2,Myth,"Character_34,Character_451,Character_399"
+Event_252,event,East Blue,2,Supernovas,"Character_3,Character_212,Character_296"
+Event_253,event,East Blue,2,Allies,"Character_31,Character_11"
+Event_254,event,Sabaody,2,CelestialDragons,"Character_31,Character_262,Character_437"
+Event_255,event,Whole Cake,1,StrawHats,"Character_2,Character_167,Character_317"
+Event_256,event,Egghead,2,StrawHats,"Character_477,Character_433,Character_5"
+Event_257,event,Final Saga,1,CP0,"Character_289,Character_57,Character_145"
+Event_258,event,Impel Down,1,Villains,"Character_495,Character_337,Character_186"
+Event_259,event,Alabasta,2,Marines,"Character_148,Character_466"
+Event_260,event,Wano,1,Revolutionaries,Character_142
+Event_261,event,Wano,1,Supernovas,"Character_185,Character_57"
+Event_262,event,Water 7,2,Yonko,Character_232
+Event_263,event,Wano,2,StrawHats,Character_480
+Event_264,event,Impel Down,1,StrawHats,"Character_264,Character_242,Character_35"
+Event_265,event,Impel Down,1,Villains,"Character_403,Character_407,Character_446"
+Event_266,event,Wano,1,TragedyBond,"Character_319,Character_138,Character_27"
+Event_267,event,Dressrosa,2,StrawHats,"Character_302,Character_30,Character_190"
+Event_268,event,Dressrosa,2,Supernovas,"Character_125,Character_51,Character_213"
+Event_269,event,Sabaody,1,CP0,Character_182
+Event_270,event,Marineford,1,AncientLore,"Character_245,Character_48"
+Event_271,event,Egghead,2,StrawHatDestiny,"Character_238,Character_212"
+Event_272,event,Water 7,2,Yonko,"Character_268,Character_372"
+Event_273,event,Enies Lobby,2,CP0,"Character_298,Character_263,Character_127"
+Event_274,event,Thriller Bark,2,CelestialDragons,Character_304
+Event_275,event,Dressrosa,2,StrawHatDestiny,Character_306
+Event_276,event,Skypiea,2,CelestialDragons,"Character_390,Character_448,Character_322"
+Event_277,event,East Blue,2,TragedyBond,"Character_34,Character_486"
+Event_278,event,Whole Cake,1,TragedyBond,"Character_82,Character_376"
+Event_279,event,Wano,1,Allies,"Character_324,Character_449"
+Event_280,event,Wano,1,Warlords,"Character_196,Character_280,Character_40"
+Event_281,event,Egghead,2,CP0,"Character_43,Character_400"
+Event_282,event,Fishman Island,2,Islands,"Character_330,Character_458"
+Event_283,event,East Blue,1,CelestialDragons,"Character_72,Character_433,Character_104"
+Event_284,event,Thriller Bark,1,Villains,Character_272
+Event_285,event,Marineford,1,CelestialDragons,Character_221
+Event_286,event,Alabasta,1,AncientLore,"Character_144,Character_257,Character_89"
+Event_287,event,Thriller Bark,1,Supernovas,"Character_240,Character_338"
+Event_288,event,Sabaody,2,Supernovas,"Character_235,Character_222,Character_16"
+Event_289,event,Wano,1,Yonko,"Character_427,Character_13,Character_268"
+Event_290,event,East Blue,1,CP0,"Character_271,Character_395"
+Event_291,event,Fishman Island,2,Villains,"Character_87,Character_261,Character_25"
+Event_292,event,Punk Hazard,2,AncientLore,"Character_345,Character_208,Character_499"
+Event_293,event,Impel Down,1,Supernovas,Character_299
+Event_294,event,Marineford,2,Islands,Character_214
+Event_295,event,East Blue,2,StrawHats,"Character_434,Character_44"
+Event_296,event,Wano,1,Islands,"Character_189,Character_229"
+Event_297,event,Punk Hazard,1,CelestialDragons,"Character_257,Character_291"
+Event_298,event,Thriller Bark,2,StrawHats,"Character_250,Character_367"
+Event_299,event,Alabasta,1,Supernovas,"Character_335,Character_162,Character_332"
+Event_300,event,Marineford,2,Marines,"Character_40,Character_391,Character_271"
+Event_301,event,Egghead,1,Revolutionaries,"Character_235,Character_168"
+Event_302,event,Punk Hazard,1,StrawHatDestiny,Character_168
+Event_303,event,Fishman Island,2,Warlords,"Character_337,Character_370"
+Event_304,event,Water 7,2,StrawHatDestiny,"Character_359,Character_408"
+Event_305,event,Punk Hazard,1,CelestialDragons,Character_48
+Event_306,event,Sabaody,1,AncientLore,Character_120
+Event_307,event,Whole Cake,1,Islands,Character_332
+Event_308,event,Wano,2,Revolutionaries,Character_385
+Event_309,event,Water 7,1,Allies,Character_492
+Event_310,event,Final Saga,1,TragedyBond,Character_25
+Event_311,event,Sabaody,2,CelestialDragons,"Character_354,Character_35"
+Event_312,event,Whole Cake,2,Islands,Character_291
+Event_313,event,Whole Cake,2,Supernovas,Character_14
+Event_314,event,Water 7,2,Revolutionaries,Character_466
+Event_315,event,Sabaody,2,Revolutionaries,"Character_33,Character_407,Character_482"
+Event_316,event,Egghead,1,CelestialDragons,"Character_15,Character_84,Character_358"
+Event_317,event,Fishman Island,2,CelestialDragons,"Character_138,Character_45,Character_230"
+Event_318,event,Marineford,2,TragedyBond,"Character_112,Character_285"
+Event_319,event,Fishman Island,2,AncientLore,Character_107
+Event_320,event,Thriller Bark,2,Supernovas,Character_238
+Event_321,event,Dressrosa,1,Allies,"Character_68,Character_405"
+Event_322,event,Wano,1,AncientLore,Character_447
+Event_323,event,Enies Lobby,1,Myth,Character_325
+Event_324,event,Marineford,2,CP0,"Character_93,Character_210,Character_191"
+Event_325,event,Punk Hazard,2,CP0,"Character_404,Character_362"
+Event_326,event,Punk Hazard,1,Allies,"Character_112,Character_389,Character_57"
+Event_327,event,Marineford,2,AncientLore,"Character_434,Character_424"
+Event_328,event,Thriller Bark,2,Marines,"Character_400,Character_132"
+Event_329,event,Egghead,2,Supernovas,Character_431
+Event_330,event,Water 7,2,Marines,"Character_436,Character_86,Character_98"
+Event_331,event,Sabaody,1,StrawHats,"Character_222,Character_347"
+Event_332,event,Skypiea,1,TragedyBond,"Character_211,Character_138"
+Event_333,event,Fishman Island,2,CP0,"Character_224,Character_12"
+Event_334,event,Skypiea,2,CP0,Character_400
+Event_335,event,Impel Down,1,Marines,"Character_72,Character_415"
+Event_336,event,Marineford,1,Islands,"Character_310,Character_273"
+Event_337,event,Fishman Island,1,Villains,Character_247
+Event_338,event,Final Saga,2,Revolutionaries,"Character_72,Character_352,Character_401"
+Event_339,event,Punk Hazard,2,Yonko,"Character_396,Character_276"
+Event_340,event,Sabaody,2,Myth,"Character_402,Character_490,Character_276"
+Event_341,event,Enies Lobby,1,CP0,Character_346
+Event_342,event,Skypiea,1,CelestialDragons,"Character_29,Character_100,Character_208"
+Event_343,event,East Blue,2,Yonko,"Character_157,Character_181"
+Event_344,event,Water 7,1,StrawHats,Character_333
+Event_345,event,Enies Lobby,1,Marines,"Character_255,Character_12"
+Event_346,event,Fishman Island,1,Revolutionaries,Character_314
+Event_347,event,Dressrosa,1,Marines,Character_148
+Event_348,event,Impel Down,1,AncientLore,"Character_354,Character_174,Character_373"
+Event_349,event,Sabaody,2,CP0,"Character_195,Character_29"
+Event_350,event,Wano,1,StrawHats,"Character_144,Character_431"
+Event_351,event,Water 7,2,TragedyBond,Character_425
+Event_352,event,Final Saga,1,Villains,"Character_449,Character_361,Character_154"
+Event_353,event,East Blue,2,CP0,"Character_442,Character_12,Character_391"
+Event_354,event,Dressrosa,2,TragedyBond,"Character_102,Character_109,Character_446"
+Event_355,event,Egghead,1,Revolutionaries,"Character_178,Character_115"
+Event_356,event,Impel Down,1,Myth,Character_124
+Event_357,event,Enies Lobby,1,CP0,"Character_431,Character_363,Character_373"
+Event_358,event,Wano,1,Islands,"Character_217,Character_360,Character_413"
+Event_359,event,Punk Hazard,1,StrawHatDestiny,Character_116
+Event_360,event,Whole Cake,1,Villains,"Character_31,Character_356,Character_462"
+Event_361,event,Water 7,1,Yonko,"Character_201,Character_202"
+Event_362,event,Marineford,2,CP0,"Character_401,Character_288"
+Event_363,event,Wano,2,CP0,"Character_476,Character_285"
+Event_364,event,Punk Hazard,1,Islands,"Character_144,Character_271"
+Event_365,event,Impel Down,2,Yonko,Character_107
+Event_366,event,East Blue,1,CP0,"Character_447,Character_149"
+Event_367,event,Final Saga,1,TragedyBond,"Character_326,Character_214,Character_440"
+Event_368,event,Punk Hazard,2,StrawHats,Character_302
+Event_369,event,East Blue,1,Villains,Character_83
+Event_370,event,Skypiea,2,Warlords,Character_99
+Event_371,event,East Blue,1,Yonko,Character_271
+Event_372,event,Final Saga,1,Allies,"Character_113,Character_281,Character_85"
+Event_373,event,Skypiea,1,Revolutionaries,Character_51
+Event_374,event,Alabasta,2,Islands,Character_162
+Event_375,event,Dressrosa,1,Villains,"Character_497,Character_486"
+Event_376,event,Punk Hazard,2,Myth,"Character_2,Character_321,Character_345"
+Event_377,event,Dressrosa,2,Allies,"Character_341,Character_150"
+Event_378,event,Fishman Island,2,Islands,Character_164
+Event_379,event,Whole Cake,1,Marines,Character_10
+Event_380,event,Egghead,2,AncientLore,"Character_336,Character_248,Character_92"
+Event_381,event,Impel Down,1,CP0,Character_88
+Event_382,event,Wano,2,Revolutionaries,"Character_300,Character_118"
+Event_383,event,Whole Cake,1,Villains,Character_175
+Event_384,event,Impel Down,2,Marines,Character_21
+Event_385,event,Sabaody,1,Marines,Character_213
+Event_386,event,Thriller Bark,1,Revolutionaries,Character_335
+Event_387,event,Dressrosa,1,AncientLore,Character_111
+Event_388,event,Alabasta,2,Supernovas,Character_210
+Event_389,event,Final Saga,2,Marines,Character_364
+Event_390,event,Fishman Island,1,Yonko,Character_387
+Event_391,event,Sabaody,1,Allies,"Character_222,Character_252"
+Event_392,event,Fishman Island,2,Warlords,"Character_131,Character_115,Character_370"
+Event_393,event,Skypiea,1,Myth,Character_390
+Event_394,event,Skypiea,2,StrawHatDestiny,Character_384
+Event_395,event,Whole Cake,1,Warlords,"Character_337,Character_69,Character_163"
+Event_396,event,Water 7,1,Myth,"Character_416,Character_3,Character_11"
+Event_397,event,Whole Cake,1,Villains,Character_263
+Event_398,event,Wano,1,CelestialDragons,Character_370
+Event_399,event,East Blue,1,Islands,"Character_22,Character_225"
+Event_400,event,Egghead,2,Villains,"Character_206,Character_2"
+Event_401,event,Punk Hazard,1,TragedyBond,Character_476
+Event_402,event,Impel Down,2,Myth,"Character_347,Character_328,Character_217"
+Event_403,event,Marineford,2,Islands,"Character_169,Character_26,Character_156"
+Event_404,event,Egghead,2,CelestialDragons,"Character_346,Character_202"
+Event_405,event,Water 7,2,Marines,"Character_364,Character_157"
+Event_406,event,Fishman Island,1,Warlords,Character_364
+Event_407,event,Final Saga,1,Myth,Character_142
+Event_408,event,East Blue,1,StrawHats,Character_362
+Event_409,event,Sabaody,1,CP0,"Character_351,Character_272"
+Event_410,event,Impel Down,1,StrawHatDestiny,Character_499
+Event_411,event,Fishman Island,2,TragedyBond,"Character_400,Character_111"
+Event_412,event,Marineford,1,Supernovas,Character_21
+Event_413,event,Whole Cake,1,Supernovas,"Character_479,Character_214,Character_109"
+Event_414,event,Enies Lobby,1,Supernovas,"Character_247,Character_185"
+Event_415,event,Enies Lobby,1,Islands,"Character_128,Character_469"
+Event_416,event,Sabaody,1,Yonko,"Character_384,Character_343,Character_305"
+Event_417,event,Whole Cake,1,Allies,"Character_475,Character_234,Character_181"
+Event_418,event,Whole Cake,2,Myth,"Character_28,Character_240,Character_375"
+Event_419,event,Egghead,2,AncientLore,Character_394
+Event_420,event,Water 7,2,Myth,Character_443
+Event_421,event,Final Saga,2,StrawHatDestiny,"Character_287,Character_79"
+Event_422,event,Water 7,2,Yonko,"Character_67,Character_330"
+Event_423,event,Punk Hazard,1,StrawHats,"Character_367,Character_254"
+Event_424,event,Punk Hazard,1,StrawHatDestiny,Character_322
+Event_425,event,Wano,1,StrawHats,Character_329
+Event_426,event,Whole Cake,2,CP0,Character_305
+Event_427,event,Wano,2,Myth,Character_116
+Event_428,event,Skypiea,1,Revolutionaries,"Character_89,Character_369"
+Event_429,event,East Blue,2,TragedyBond,Character_438
+Event_430,event,Water 7,2,Warlords,Character_266
+Event_431,event,Dressrosa,2,Allies,"Character_39,Character_216"
+Event_432,event,Wano,1,StrawHatDestiny,"Character_396,Character_51"
+Event_433,event,Impel Down,1,Myth,"Character_425,Character_311"
+Event_434,event,Water 7,2,TragedyBond,"Character_281,Character_177,Character_221"
+Event_435,event,Punk Hazard,1,StrawHats,Character_32
+Event_436,event,Wano,1,Warlords,Character_372
+Event_437,event,Final Saga,1,CelestialDragons,"Character_194,Character_64"
+Event_438,event,Skypiea,2,Supernovas,Character_121
+Event_439,event,Dressrosa,2,AncientLore,"Character_397,Character_71,Character_357"
+Event_440,event,Fishman Island,1,StrawHatDestiny,"Character_348,Character_209"
+Event_441,event,Enies Lobby,1,Supernovas,"Character_405,Character_500"
+Event_442,event,Impel Down,1,Allies,Character_471
+Event_443,event,Enies Lobby,1,StrawHats,Character_57
+Event_444,event,Punk Hazard,2,Marines,Character_491
+Event_445,event,Impel Down,1,Yonko,"Character_223,Character_379,Character_43"
+Event_446,event,Egghead,2,Warlords,"Character_177,Character_300,Character_323"
+Event_447,event,Punk Hazard,1,StrawHatDestiny,"Character_62,Character_394,Character_297"
+Event_448,event,Final Saga,1,CelestialDragons,"Character_285,Character_178"
+Event_449,event,Final Saga,1,AncientLore,"Character_102,Character_157"
+Event_450,event,Alabasta,1,Villains,"Character_18,Character_117,Character_351"
+Foreshadow_1,foreshadow,Wano,2,Marines,Reveal_1
+Foreshadow_2,foreshadow,Skypiea,2,TragedyBond,Reveal_2
+Foreshadow_3,foreshadow,Water 7,2,Revolutionaries,Reveal_3
+Foreshadow_4,foreshadow,Fishman Island,2,Myth,Reveal_4
+Foreshadow_5,foreshadow,Marineford,2,Yonko,Reveal_5
+Foreshadow_6,foreshadow,Marineford,2,CP0,Reveal_6
+Foreshadow_7,foreshadow,Whole Cake,2,TragedyBond,Reveal_7
+Foreshadow_8,foreshadow,Fishman Island,2,TragedyBond,Reveal_8
+Foreshadow_9,foreshadow,Sabaody,2,Revolutionaries,Reveal_9
+Foreshadow_10,foreshadow,Alabasta,2,Allies,Reveal_10
+Foreshadow_11,foreshadow,Water 7,2,CelestialDragons,Reveal_11
+Foreshadow_12,foreshadow,Whole Cake,2,Islands,Reveal_12
+Foreshadow_13,foreshadow,Enies Lobby,2,CelestialDragons,Reveal_13
+Foreshadow_14,foreshadow,Whole Cake,2,StrawHatDestiny,Reveal_14
+Foreshadow_15,foreshadow,Water 7,2,CP0,Reveal_15
+Foreshadow_16,foreshadow,Dressrosa,2,AncientLore,Reveal_16
+Foreshadow_17,foreshadow,Enies Lobby,2,Warlords,Reveal_17
+Foreshadow_18,foreshadow,Dressrosa,2,Yonko,Reveal_18
+Foreshadow_19,foreshadow,Skypiea,2,Yonko,Reveal_19
+Foreshadow_20,foreshadow,Whole Cake,2,Supernovas,Reveal_20
+Foreshadow_21,foreshadow,East Blue,2,Warlords,Reveal_21
+Foreshadow_22,foreshadow,Dressrosa,2,StrawHats,Reveal_22
+Foreshadow_23,foreshadow,Sabaody,2,Supernovas,Reveal_23
+Foreshadow_24,foreshadow,Enies Lobby,2,Yonko,Reveal_24
+Foreshadow_25,foreshadow,Enies Lobby,2,StrawHatDestiny,Reveal_25
+Foreshadow_26,foreshadow,Fishman Island,2,CP0,Reveal_26
+Foreshadow_27,foreshadow,Alabasta,2,Yonko,Reveal_27
+Foreshadow_28,foreshadow,Water 7,2,Yonko,Reveal_28
+Foreshadow_29,foreshadow,Egghead,2,StrawHats,Reveal_29
+Foreshadow_30,foreshadow,Final Saga,2,Villains,Reveal_30
+Foreshadow_31,foreshadow,Alabasta,2,Revolutionaries,Reveal_31
+Foreshadow_32,foreshadow,Sabaody,2,Revolutionaries,Reveal_32
+Foreshadow_33,foreshadow,Marineford,2,Supernovas,Reveal_33
+Foreshadow_34,foreshadow,Skypiea,2,Warlords,Reveal_34
+Foreshadow_35,foreshadow,Final Saga,2,Villains,Reveal_35
+Foreshadow_36,foreshadow,Punk Hazard,2,Warlords,Reveal_36
+Foreshadow_37,foreshadow,Enies Lobby,2,Yonko,Reveal_37
+Foreshadow_38,foreshadow,Enies Lobby,2,StrawHatDestiny,Reveal_38
+Foreshadow_39,foreshadow,Alabasta,2,TragedyBond,Reveal_39
+Foreshadow_40,foreshadow,East Blue,2,Marines,Reveal_40
+Foreshadow_41,foreshadow,Enies Lobby,2,Revolutionaries,Reveal_41
+Foreshadow_42,foreshadow,Water 7,2,Myth,Reveal_42
+Foreshadow_43,foreshadow,Wano,2,Islands,Reveal_43
+Foreshadow_44,foreshadow,Alabasta,2,Yonko,Reveal_44
+Foreshadow_45,foreshadow,East Blue,2,StrawHats,Reveal_45
+Foreshadow_46,foreshadow,Water 7,2,Allies,Reveal_46
+Foreshadow_47,foreshadow,Wano,2,StrawHatDestiny,Reveal_47
+Foreshadow_48,foreshadow,Skypiea,2,CP0,Reveal_48
+Foreshadow_49,foreshadow,East Blue,2,CP0,Reveal_49
+Foreshadow_50,foreshadow,Enies Lobby,2,Yonko,Reveal_50
+Foreshadow_51,foreshadow,Egghead,2,Islands,Reveal_51
+Foreshadow_52,foreshadow,Impel Down,2,Villains,Reveal_52
+Foreshadow_53,foreshadow,Dressrosa,2,Villains,Reveal_53
+Foreshadow_54,foreshadow,Dressrosa,2,Warlords,Reveal_54
+Foreshadow_55,foreshadow,Water 7,2,TragedyBond,Reveal_55
+Foreshadow_56,foreshadow,Egghead,2,StrawHats,Reveal_56
+Foreshadow_57,foreshadow,Alabasta,2,StrawHats,Reveal_57
+Foreshadow_58,foreshadow,Skypiea,2,StrawHats,Reveal_58
+Foreshadow_59,foreshadow,Marineford,2,StrawHats,Reveal_59
+Foreshadow_60,foreshadow,Punk Hazard,2,StrawHatDestiny,Reveal_60
+Foreshadow_61,foreshadow,Thriller Bark,2,Supernovas,Reveal_61
+Foreshadow_62,foreshadow,Whole Cake,2,CelestialDragons,Reveal_62
+Foreshadow_63,foreshadow,Skypiea,2,Warlords,Reveal_63
+Foreshadow_64,foreshadow,Punk Hazard,2,Villains,Reveal_64
+Foreshadow_65,foreshadow,Sabaody,2,Allies,Reveal_65
+Foreshadow_66,foreshadow,Dressrosa,2,Revolutionaries,Reveal_66
+Foreshadow_67,foreshadow,Skypiea,2,Allies,Reveal_67
+Foreshadow_68,foreshadow,Water 7,2,TragedyBond,Reveal_68
+Foreshadow_69,foreshadow,Dressrosa,2,Islands,Reveal_69
+Foreshadow_70,foreshadow,Dressrosa,2,Marines,Reveal_70
+Foreshadow_71,foreshadow,Fishman Island,2,StrawHats,Reveal_71
+Foreshadow_72,foreshadow,Egghead,2,CP0,Reveal_72
+Foreshadow_73,foreshadow,Dressrosa,2,Villains,Reveal_73
+Foreshadow_74,foreshadow,Thriller Bark,2,CP0,Reveal_74
+Foreshadow_75,foreshadow,Sabaody,2,StrawHats,Reveal_75
+Foreshadow_76,foreshadow,Final Saga,2,Villains,Reveal_76
+Foreshadow_77,foreshadow,Punk Hazard,2,Villains,Reveal_77
+Foreshadow_78,foreshadow,Skypiea,2,Revolutionaries,Reveal_78
+Foreshadow_79,foreshadow,Wano,2,Myth,Reveal_79
+Foreshadow_80,foreshadow,Punk Hazard,2,Warlords,Reveal_80
+Foreshadow_81,foreshadow,Wano,2,TragedyBond,
+Foreshadow_82,foreshadow,East Blue,2,Islands,
+Foreshadow_83,foreshadow,Fishman Island,2,CP0,
+Foreshadow_84,foreshadow,Punk Hazard,2,CP0,
+Foreshadow_85,foreshadow,Marineford,2,Allies,
+Foreshadow_86,foreshadow,Dressrosa,2,Warlords,
+Foreshadow_87,foreshadow,Punk Hazard,2,CP0,
+Foreshadow_88,foreshadow,Thriller Bark,2,Supernovas,
+Foreshadow_89,foreshadow,Fishman Island,2,Allies,
+Foreshadow_90,foreshadow,Final Saga,2,StrawHatDestiny,
+Foreshadow_91,foreshadow,Thriller Bark,2,CelestialDragons,
+Foreshadow_92,foreshadow,Punk Hazard,2,StrawHatDestiny,
+Foreshadow_93,foreshadow,Marineford,2,Marines,
+Foreshadow_94,foreshadow,Impel Down,2,Myth,
+Foreshadow_95,foreshadow,Enies Lobby,2,Warlords,
+Foreshadow_96,foreshadow,Whole Cake,2,Yonko,
+Foreshadow_97,foreshadow,Enies Lobby,2,Allies,
+Foreshadow_98,foreshadow,Water 7,2,Yonko,
+Foreshadow_99,foreshadow,Enies Lobby,2,Islands,
+Foreshadow_100,foreshadow,Thriller Bark,2,Allies,
+Foreshadow_101,foreshadow,Marineford,2,Villains,
+Foreshadow_102,foreshadow,Thriller Bark,2,Revolutionaries,
+Foreshadow_103,foreshadow,Whole Cake,2,Supernovas,
+Foreshadow_104,foreshadow,Dressrosa,2,AncientLore,
+Foreshadow_105,foreshadow,Whole Cake,2,StrawHats,
+Foreshadow_106,foreshadow,Thriller Bark,2,CP0,
+Foreshadow_107,foreshadow,Water 7,2,CP0,
+Foreshadow_108,foreshadow,Whole Cake,2,Warlords,
+Foreshadow_109,foreshadow,East Blue,2,CP0,
+Foreshadow_110,foreshadow,Water 7,2,Villains,
+Foreshadow_111,foreshadow,Water 7,2,Islands,
+Foreshadow_112,foreshadow,Whole Cake,2,Revolutionaries,
+Foreshadow_113,foreshadow,Impel Down,2,Villains,
+Foreshadow_114,foreshadow,Punk Hazard,2,CelestialDragons,
+Foreshadow_115,foreshadow,Marineford,2,Warlords,
+Foreshadow_116,foreshadow,Whole Cake,2,Islands,
+Foreshadow_117,foreshadow,Final Saga,2,StrawHats,
+Foreshadow_118,foreshadow,Enies Lobby,2,AncientLore,
+Foreshadow_119,foreshadow,Whole Cake,2,Revolutionaries,
+Foreshadow_120,foreshadow,Wano,2,Marines,
+Foreshadow_121,foreshadow,East Blue,2,StrawHatDestiny,
+Foreshadow_122,foreshadow,Thriller Bark,2,StrawHatDestiny,
+Foreshadow_123,foreshadow,Dressrosa,2,CP0,
+Foreshadow_124,foreshadow,Enies Lobby,2,Yonko,
+Foreshadow_125,foreshadow,Sabaody,2,TragedyBond,
+Foreshadow_126,foreshadow,Impel Down,2,Marines,
+Foreshadow_127,foreshadow,Marineford,2,StrawHatDestiny,
+Foreshadow_128,foreshadow,Final Saga,2,StrawHats,
+Foreshadow_129,foreshadow,Fishman Island,2,Villains,
+Foreshadow_130,foreshadow,Final Saga,2,Villains,
+Foreshadow_131,foreshadow,Enies Lobby,2,Warlords,
+Foreshadow_132,foreshadow,Final Saga,2,CP0,
+Foreshadow_133,foreshadow,Final Saga,2,StrawHats,
+Foreshadow_134,foreshadow,Alabasta,2,Myth,
+Foreshadow_135,foreshadow,Punk Hazard,2,StrawHatDestiny,
+Foreshadow_136,foreshadow,Dressrosa,2,Myth,
+Foreshadow_137,foreshadow,Thriller Bark,2,TragedyBond,
+Foreshadow_138,foreshadow,Punk Hazard,2,Supernovas,
+Foreshadow_139,foreshadow,Egghead,2,CelestialDragons,
+Foreshadow_140,foreshadow,Punk Hazard,2,Warlords,
+Foreshadow_141,foreshadow,Skypiea,2,Yonko,
+Foreshadow_142,foreshadow,Fishman Island,2,Myth,
+Foreshadow_143,foreshadow,Marineford,2,Warlords,
+Foreshadow_144,foreshadow,Alabasta,2,CelestialDragons,
+Foreshadow_145,foreshadow,Alabasta,2,Marines,
+Foreshadow_146,foreshadow,East Blue,2,Marines,
+Foreshadow_147,foreshadow,East Blue,2,Allies,
+Foreshadow_148,foreshadow,Fishman Island,2,StrawHats,
+Foreshadow_149,foreshadow,Impel Down,2,StrawHatDestiny,
+Foreshadow_150,foreshadow,East Blue,2,Revolutionaries,
+Reveal_1,reveal,Fishman Island,3,CelestialDragons,Character_464
+Reveal_2,reveal,Egghead,3,Yonko,Character_96
+Reveal_3,reveal,Skypiea,3,StrawHats,Character_497
+Reveal_4,reveal,Dressrosa,3,Supernovas,Character_451
+Reveal_5,reveal,Wano,3,Warlords,Character_72
+Reveal_6,reveal,Whole Cake,3,Myth,Character_163
+Reveal_7,reveal,Water 7,3,StrawHatDestiny,Character_329
+Reveal_8,reveal,Marineford,3,Supernovas,Character_379
+Reveal_9,reveal,Egghead,3,CelestialDragons,Character_238
+Reveal_10,reveal,Sabaody,3,StrawHatDestiny,Character_290
+Reveal_11,reveal,Final Saga,3,Myth,Character_118
+Reveal_12,reveal,Whole Cake,3,AncientLore,Character_432
+Reveal_13,reveal,Impel Down,3,Villains,Character_276
+Reveal_14,reveal,Sabaody,3,Yonko,Character_323
+Reveal_15,reveal,Whole Cake,3,StrawHats,Character_300
+Reveal_16,reveal,Enies Lobby,3,CP0,Character_153
+Reveal_17,reveal,Marineford,3,Warlords,Character_3
+Reveal_18,reveal,East Blue,3,StrawHatDestiny,Character_425
+Reveal_19,reveal,Whole Cake,3,StrawHats,Character_388
+Reveal_20,reveal,Wano,3,Warlords,Character_68
+Reveal_21,reveal,Marineford,3,Islands,Character_201
+Reveal_22,reveal,Skypiea,3,Islands,Character_98
+Reveal_23,reveal,Skypiea,3,StrawHats,Character_449
+Reveal_24,reveal,Punk Hazard,3,Revolutionaries,Character_480
+Reveal_25,reveal,Enies Lobby,3,CP0,Character_84
+Reveal_26,reveal,Fishman Island,3,StrawHats,Character_47
+Reveal_27,reveal,Fishman Island,3,CelestialDragons,Character_180
+Reveal_28,reveal,Water 7,3,StrawHatDestiny,Character_244
+Reveal_29,reveal,Fishman Island,3,TragedyBond,Character_147
+Reveal_30,reveal,Water 7,3,TragedyBond,Character_393
+Reveal_31,reveal,Water 7,3,Villains,Character_293
+Reveal_32,reveal,Alabasta,3,Warlords,Character_194
+Reveal_33,reveal,Water 7,3,Yonko,Character_306
+Reveal_34,reveal,Marineford,3,CelestialDragons,Character_295
+Reveal_35,reveal,Sabaody,3,Supernovas,Character_205
+Reveal_36,reveal,Wano,3,Marines,Character_241
+Reveal_37,reveal,Dressrosa,3,Yonko,Character_175
+Reveal_38,reveal,Marineford,3,TragedyBond,Character_65
+Reveal_39,reveal,East Blue,3,TragedyBond,Character_132
+Reveal_40,reveal,Wano,3,Villains,Character_310
+Reveal_41,reveal,Egghead,3,Villains,Character_451
+Reveal_42,reveal,Fishman Island,3,CP0,Character_78
+Reveal_43,reveal,Sabaody,3,Revolutionaries,Character_374
+Reveal_44,reveal,Alabasta,3,Islands,Character_112
+Reveal_45,reveal,Fishman Island,3,Islands,Character_459
+Reveal_46,reveal,Final Saga,3,StrawHats,Character_94
+Reveal_47,reveal,Impel Down,3,AncientLore,Character_419
+Reveal_48,reveal,Whole Cake,3,Yonko,Character_197
+Reveal_49,reveal,Dressrosa,3,StrawHatDestiny,Character_297
+Reveal_50,reveal,Whole Cake,3,AncientLore,Character_63
+Reveal_51,reveal,Dressrosa,3,StrawHatDestiny,Character_493
+Reveal_52,reveal,Marineford,3,StrawHatDestiny,Character_211
+Reveal_53,reveal,Skypiea,3,StrawHats,Character_69
+Reveal_54,reveal,Sabaody,3,CelestialDragons,Character_489
+Reveal_55,reveal,Punk Hazard,3,Villains,Character_228
+Reveal_56,reveal,Fishman Island,3,StrawHatDestiny,Character_269
+Reveal_57,reveal,Impel Down,3,StrawHats,Character_281
+Reveal_58,reveal,Egghead,3,AncientLore,Character_452
+Reveal_59,reveal,East Blue,3,Supernovas,Character_146
+Reveal_60,reveal,Skypiea,3,CelestialDragons,Character_26
+Reveal_61,reveal,Whole Cake,3,StrawHatDestiny,Character_298
+Reveal_62,reveal,Sabaody,3,StrawHatDestiny,Character_482
+Reveal_63,reveal,Enies Lobby,3,AncientLore,Character_401
+Reveal_64,reveal,Skypiea,3,StrawHatDestiny,Character_246
+Reveal_65,reveal,Enies Lobby,3,Villains,Character_13
+Reveal_66,reveal,Thriller Bark,3,Myth,Character_324
+Reveal_67,reveal,East Blue,3,Warlords,Character_376
+Reveal_68,reveal,East Blue,3,StrawHatDestiny,Character_274
+Reveal_69,reveal,Thriller Bark,3,StrawHatDestiny,Character_442
+Reveal_70,reveal,Punk Hazard,3,Yonko,Character_468
+Reveal_71,reveal,Skypiea,3,Warlords,Character_261
+Reveal_72,reveal,Fishman Island,3,StrawHats,Character_16
+Reveal_73,reveal,Thriller Bark,3,Myth,Character_241
+Reveal_74,reveal,Sabaody,3,Revolutionaries,Character_174
+Reveal_75,reveal,Wano,3,Myth,Character_365
+Reveal_76,reveal,Whole Cake,3,Warlords,Character_437
+Reveal_77,reveal,Thriller Bark,3,Villains,Character_480
+Reveal_78,reveal,Final Saga,3,Marines,Character_229
+Reveal_79,reveal,Alabasta,3,Supernovas,Character_278
+Reveal_80,reveal,Punk Hazard,3,CP0,Character_89
+Mystery_1,mystery,Water 7,3,Supernovas,Character_168
+Mystery_2,mystery,Dressrosa,3,StrawHatDestiny,Character_172
+Mystery_3,mystery,Thriller Bark,3,StrawHatDestiny,Character_391
+Mystery_4,mystery,Whole Cake,3,CelestialDragons,Character_500
+Mystery_5,mystery,Dressrosa,3,CelestialDragons,Character_156
+Mystery_6,mystery,Wano,3,Yonko,Character_450
+Mystery_7,mystery,Whole Cake,3,Myth,Character_197
+Mystery_8,mystery,Marineford,3,StrawHats,Character_21
+Mystery_9,mystery,Marineford,3,Yonko,Character_459
+Mystery_10,mystery,Final Saga,3,CelestialDragons,Character_70
+Mystery_11,mystery,Wano,3,AncientLore,Character_173
+Mystery_12,mystery,Fishman Island,3,StrawHatDestiny,Character_37
+Mystery_13,mystery,Skypiea,3,Allies,Character_485
+Mystery_14,mystery,Fishman Island,3,Marines,Character_52
+Mystery_15,mystery,Dressrosa,3,AncientLore,Character_421
+Mystery_16,mystery,Fishman Island,3,Warlords,Character_316
+Mystery_17,mystery,Water 7,3,Marines,Character_148
+Mystery_18,mystery,Final Saga,3,AncientLore,Character_474
+Mystery_19,mystery,Alabasta,3,AncientLore,Character_379
+Mystery_20,mystery,East Blue,3,AncientLore,Character_344
+Mystery_21,mystery,Enies Lobby,3,StrawHats,Character_8
+Mystery_22,mystery,Water 7,3,Myth,Character_168
+Mystery_23,mystery,Sabaody,3,CelestialDragons,Character_474
+Mystery_24,mystery,Sabaody,3,CP0,Character_92
+Mystery_25,mystery,Water 7,3,Warlords,Character_12
+Mystery_26,mystery,Alabasta,3,Islands,Character_287
+Mystery_27,mystery,Impel Down,3,Yonko,Character_444
+Mystery_28,mystery,Wano,3,Yonko,Character_476
+Mystery_29,mystery,Marineford,3,Islands,Character_384
+Mystery_30,mystery,Whole Cake,3,CP0,Character_309
+Mystery_31,mystery,Thriller Bark,3,Myth,Character_340
+Mystery_32,mystery,East Blue,3,CP0,Character_14
+Mystery_33,mystery,Wano,3,Allies,Character_65
+Mystery_34,mystery,Marineford,3,Marines,Character_403
+Mystery_35,mystery,Wano,3,CP0,Character_261
+Mystery_36,mystery,Water 7,3,Islands,Character_203
+Mystery_37,mystery,Sabaody,3,StrawHatDestiny,Character_390
+Mystery_38,mystery,Punk Hazard,3,CelestialDragons,Character_83
+Mystery_39,mystery,Wano,3,Villains,Character_65
+Mystery_40,mystery,Wano,3,Villains,Character_421
+Mystery_41,mystery,Alabasta,3,CP0,Character_412
+Mystery_42,mystery,Wano,3,StrawHatDestiny,Character_256
+Mystery_43,mystery,East Blue,3,StrawHatDestiny,Character_223
+Mystery_44,mystery,Wano,3,Warlords,Character_454
+Mystery_45,mystery,Whole Cake,3,Warlords,Character_313
+Mystery_46,mystery,Marineford,3,CelestialDragons,Character_391
+Mystery_47,mystery,Skypiea,3,AncientLore,Character_79
+Mystery_48,mystery,Fishman Island,3,Islands,Character_356
+Mystery_49,mystery,Sabaody,3,Yonko,Character_313
+Mystery_50,mystery,Punk Hazard,3,Islands,Character_60
